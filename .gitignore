@@ -1,0 +1,13 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+.venv/
+
+# PyInstaller 构建产物
+build/
+dist/
+
+# 本地备份
+items.json.bak
