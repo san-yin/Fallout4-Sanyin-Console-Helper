@@ -10,7 +10,7 @@
 
 ## 下载
 
-前往 [Releases](https://github.com/san-yin/Fallout4-Sanyin-Console-Helper/releases) 下载最新版压缩包 `辐射四三音修改器-v1.9.zip`，解压后即可使用。
+前往 [Releases](https://github.com/san-yin/Fallout4-Sanyin-Console-Helper/releases) 下载最新版压缩包 `Fallout4-Sanyin-Console-Helper-v1.9.zip`，解压后即可使用。
 
 压缩包内包含：
 
